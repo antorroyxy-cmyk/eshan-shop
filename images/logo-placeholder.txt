@@ -1,0 +1,1 @@
+The Eshan.shop logo is generated with CSS in styles.css / HTML. Product and banner photography is loaded from remote image URLs and can be replaced with local assets.
